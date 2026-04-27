@@ -1,0 +1,8 @@
+flask
+moviepy
+openai-whisper
+transformers
+torch
+reportlab
+yake
+imageio[ffmpeg]
